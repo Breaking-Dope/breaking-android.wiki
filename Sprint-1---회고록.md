@@ -12,5 +12,7 @@
 ## Q. 이번 스프린트의 특별한 경험
 - 코틀린 람다 표현식, Null Safety 관련 skill
 ## Q. 다음 스프린트에는 무엇을 할까
+- 안드로이드 프로젝트 생성 및 기본 세팅
+- coding convention 정하기
 - UI/UX 바탕으로 레이아웃 구조 짜면서 개발 시작 (ConstraintLayout)
 - SNS 회원가입/로그인 API 이용하여 기본 로그인 & 회원가입 기능구현
