@@ -1,5 +1,3 @@
-# Coding Convention
-
 ## **Java 코드**
 
 - **변수 (var)**
