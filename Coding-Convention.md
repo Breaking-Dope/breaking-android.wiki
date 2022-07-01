@@ -1,4 +1,4 @@
-## **Java 코드**
+## **Kotlin 코드**
 
 - **변수 (var)**
     - **camelCase**로 작성
