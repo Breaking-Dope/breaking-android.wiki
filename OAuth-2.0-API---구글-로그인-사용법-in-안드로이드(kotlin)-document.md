@@ -1,6 +1,4 @@
-# OAuth 2.0 API - 구글 로그인 사용법 Document in Android
-
-- 안드로이드에서의 OAuth 구글 로그인 Documentation
+## 안드로이드에서의 OAuth 2.0 구글 로그인 Documentation
 
 ## Google Cloud Platform 설정
 
