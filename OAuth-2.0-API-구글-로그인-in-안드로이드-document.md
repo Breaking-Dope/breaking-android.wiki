@@ -1,5 +1,6 @@
 ## 안드로이드에서의 OAuth 2.0 구글 로그인 사용법 Documentation
 - written by SeungGun
+- kotlin 사용
 ## Google Cloud Platform 설정
 
 - 참고 사이트
