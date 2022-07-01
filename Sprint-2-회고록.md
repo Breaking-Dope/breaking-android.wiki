@@ -20,4 +20,4 @@
 
 ## Q. 다음 스프린트에는 무엇을 할까
 - Retrofit화 해서 사용법 문서화
-- Login View 개발 (ConstraintLayout
+- Login View 개발 (ConstraintLayout)
