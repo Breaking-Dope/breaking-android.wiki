@@ -71,7 +71,7 @@
     ```
     
 
-## **View ID Name**
+## **View id 이름**
 
 - View Binding 사용
     - **snake_case**로 작성된 id가 kotlin에서는 **camelCase**로 사용
