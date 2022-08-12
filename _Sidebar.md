@@ -7,6 +7,7 @@
      <li><a href="https://github.com/Breaking-Dope/breaking-android/wiki/Sprint-5-%ED%9A%8C%EA%B3%A0%EB%A1%9D">Sprint 5</a></li>
      <li><a href="https://github.com/Breaking-Dope/breaking-android/wiki/Sprint-6-%ED%9A%8C%EA%B3%A0%EB%A1%9D">Sprint 6</a></li>
      <li><a href="https://github.com/Breaking-Dope/breaking-android/wiki/Sprint-7-%ED%9A%8C%EA%B3%A0%EB%A1%9D">Sprint 7</a></li>
+     <li><a href="https://github.com/Breaking-Dope/breaking-android/wiki/Sprint-8-%ED%9A%8C%EA%B3%A0%EB%A1%9D">Sprint 8</a></li>
 </ul>
 
 <h1>📘 로그인 API</h1>
